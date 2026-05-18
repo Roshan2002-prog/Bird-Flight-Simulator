@@ -1,3 +1,7 @@
+/* max : forward-2,backward-4, left-10 , right-10 */
+/* test with forward - 2 , backward -4 , left -8 , right -16*/
+
+
 # Gamification
 
 Python-based Bluetooth Low Energy (BLE) control for the **Mould King MKH4.0** hub. This project connects to the hub from a computer, performs the required initialization handshake, and runs motor sequences defined in `config.json` using the `bleak` BLE client library.
